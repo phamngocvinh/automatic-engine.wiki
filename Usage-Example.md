@@ -14,7 +14,7 @@
     <a href="https://github.com/phamngocvinh/automatic-engine"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/phamngocvinh/automatic-engine">View Demo</a>
+    <a href="https://github.com/phamngocvinh/automatic-engine/wiki/Usage-Example">View Demo</a>
     ·
     <a href="https://github.com/phamngocvinh/automatic-engine/issues">Report Bug</a>
     ·
