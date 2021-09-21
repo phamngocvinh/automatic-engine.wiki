@@ -32,11 +32,14 @@
     <li>
       <a href="#numbering">Numbering</a>
     </li>
+    <li>
+      <a href="#date">Date</a>
+    </li>
   </ol>
 </details>
 
 <!-- Insert Into -->
-### Insert Into
+# Insert Into
 
 Allow you to insert word to file name
 
@@ -53,7 +56,7 @@ Allow you to insert word to file name
 
 ![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert1.jpg "Demo")
 
-Execution Result:
+## Execution Result:
 > dummy_document_no1.txt
 > 
 > dummy_document_no2.txt
@@ -75,7 +78,7 @@ Execution Result:
 
 
 <!-- Numbering -->
-### Numbering
+# Numbering
 
 Allow you to place Ascending or Descending number into file name
 
@@ -98,3 +101,37 @@ Execution Result:
 > 2company_document.txt
 > 
 > 3corporation_document.txt
+
+3. `Format` Option
+
+If the `Format?` option is selected. If numbering is 2 digits, the 1 digit number will add 0 to the beginning. 3 digits number will add 2 zeroes and so on.
+
+![Numbering Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_numbering2.jpg "Demo")
+
+Execution Result:
+> 08city_document.txt
+> 
+> 09company_document.txt
+> 
+> 10corporation_document.txt
+> 
+> 11corporation_document.txt
+
+4. `Sort by` option
+
+If `Sort by` option is selected. Files execution order will be sorted before executed.
+
+
+<!-- Date -->
+# Date
+
+Allow you to add variable format Date to file name
+
+![Date Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_date1.jpg "Demo")
+
+Execution Result:
+> 2021-09-21city_document.txt
+> 
+> 2021-09-21company_document.txt
+> 
+> 2021-09-21corporation_document.txt
