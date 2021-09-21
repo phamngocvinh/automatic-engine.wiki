@@ -76,6 +76,9 @@ Execution Result:
 
 <!-- Numbering -->
 ### Numbering
+
+Allow you to place Ascending or Descending number into file name
+
 0. Test data:
 > city_document.txt
 > 
@@ -83,3 +86,8 @@ Execution Result:
 > 
 > corporation_document.txt
 
+1. Insert location you want to insert into
+> Into location is [Zero-based](https://en.wikipedia.org/wiki/Zero-based_numbering) number
+2. Insert begin number to Increase or Decrease
+
+![Numbering Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_numbering1.jpg "Demo")
