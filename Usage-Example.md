@@ -34,24 +34,20 @@
 
 <!-- Insert Into -->
 ### Insert Into
-Test data:
+0. Test data:
 > dummy_no1.txt
 > 
 > dummy_no2.txt
 > 
 > dummy_no3.txt
 
-1. Insert the word you want to insert to file name
+1. Insert word you want to insert to file name
+2. Insert location you want to insert into
+> Into location is [Zero-based](https://en.wikipedia.org/wiki/Zero-based_numbering) number
 
 ![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert1.jpg "Demo")
 
-2. Insert the location you want to insert into
-
-> Into location is [Zero-based](https://en.wikipedia.org/wiki/Zero-based_numbering) number
-
-![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert2.jpg "Demo")
-
-Result:
+Execution Result:
 > dummy_document_no1.txt
 > 
 > dummy_document_no2.txt
@@ -62,9 +58,9 @@ Result:
 
 You can also use `Last` checkbox option to insert word to the end of file name
 
-![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert3.jpg "Demo")
+![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert2.jpg "Demo")
 
-Result:
+Execution Result:
 > dummy_no1_document.txt
 > 
 > dummy_no2_document.txt
