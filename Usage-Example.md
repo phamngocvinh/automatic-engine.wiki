@@ -35,6 +35,9 @@
     <li>
       <a href="#date">Date</a>
     </li>
+    <li>
+      <a href="#regex">Regex</a>
+    </li>
   </ol>
 </details>
 
@@ -54,7 +57,7 @@ Allow you to insert word to file name
 2. Insert location you want to insert into
 > Into location is [Zero-based](https://en.wikipedia.org/wiki/Zero-based_numbering) number
 
-![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert1.jpg "Demo")
+![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert1.jpg "Insert")
 
 ## Execution Result:
 > dummy_document_no1.txt
@@ -67,7 +70,7 @@ Allow you to insert word to file name
 
 You can also use `Last` checkbox option to insert word to the end of file name
 
-![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert2.jpg "Demo")
+![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert2.jpg "Insert")
 
 Execution Result:
 > dummy_no1_document.txt
@@ -93,7 +96,7 @@ Allow you to place Ascending or Descending number into file name
 > Into location is [Zero-based](https://en.wikipedia.org/wiki/Zero-based_numbering) number
 2. Insert begin number to Increase or Decrease
 
-![Numbering Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_numbering1.jpg "Demo")
+![Numbering Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_numbering1.jpg "Numbering")
 
 Execution Result:
 > 1city_document.txt
@@ -106,7 +109,7 @@ Execution Result:
 
 If the `Format?` option is selected. If numbering is 2 digits, the 1 digit number will add 0 to the beginning. 3 digits number will add 2 zeroes and so on.
 
-![Numbering Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_numbering2.jpg "Demo")
+![Numbering Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_numbering2.jpg "Numbering")
 
 Execution Result:
 > 08city_document.txt
@@ -127,7 +130,7 @@ If `Sort by` option is selected. Files execution order will be sorted before exe
 
 Allow you to add variable format Date to file name
 
-![Date Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_date1.jpg "Demo")
+![Date Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_date1.jpg "Date")
 
 Execution Result:
 > 2021-09-21city_document.txt
@@ -135,3 +138,26 @@ Execution Result:
 > 2021-09-21company_document.txt
 > 
 > 2021-09-21corporation_document.txt
+
+<!-- Regex-->
+# Regex
+
+Allow you to use `Regular Expression` to Search and Replace file name
+
+0. Test data:
+> city_document_inner.txt
+> 
+> company_document_outside.txt
+> 
+> corporation_document_top.txt
+
+1. Input Regex and Replace
+
+![Regex Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_regex1.jpg "Regex")
+
+Execution Result:
+> city_secret_inner.txt
+> 
+> company_secret_outside.txt
+> 
+> corporation_secret_top.txt
