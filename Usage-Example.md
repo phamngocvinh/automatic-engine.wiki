@@ -22,106 +22,51 @@
   </p>
 </p>
 
-
-
 <!-- TABLE OF CONTENTS -->
 <details open="open">
   <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
   <ol>
     <li>
-      <a href="#replace-with">Replace With</a>
+      <a href="#insert-into">Insert Into</a>
     </li>
   </ol>
 </details>
 
+<!-- Insert Into -->
+### Insert Into
+0. Dummy data
+> dummy_no1.txt
+> 
+> dummy_no2.txt
+> 
+> dummy_no3.txt
 
+1. Insert the word you want to insert to file name
 
-<!-- ABOUT THE PROJECT -->
-## About The Project
+![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert1.jpg "Demo")
 
-[![Product Name Screen Shot][product-screenshot]](https://github.com/phamngocvinh/automatic-engine/)
+2. Insert the location you want to insert into
 
-Automatic Engine allow you to rename multiple files with difference options.
+> Into location is [Zero-based](https://en.wikipedia.org/wiki/Zero-based_numbering) number
 
-This help you to reduce unnecessary repeated task
+![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert2.jpg "Demo")
 
-### Built With
+Result:
+> dummy_document_no1.txt
+> 
+> dummy_document_no2.txt
+> 
+> dummy_document_no3.txt
 
-* [Visual Studio](https://visualstudio.microsoft.com/vs/community/)
+3. `Last` option
 
+You can also use `Last` checkbox option to insert word to the end of file name
 
-<!-- GETTING STARTED -->
-## Getting Started
+![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert3.jpg "Demo")
 
-<!-- Installation -->
-### Installation
-
-1. Download the [latest version](https://github.com/phamngocvinh/automatic-engine/releases/latest)
-2. Run automatic-engine.exe
-
-### Usage Example
-1. Specific folder contain multiple files in `Folder Path`
-2. Input Word you want to `Replace`
-3. Input Word you want to replace `With`
-4. Press `Preview` button to show the result before execution
-5. Press `Execute` to begin rename process
-
-_For more examples, please refer to the [Documentation](https://github.com/phamngocvinh/automatic-engine/wiki)_
-
-<!-- Build -->
-### Build
-
-To get a local copy up and running follow these simple steps.
-
-1. Clone the repo
-   ```sh
-   git clone https://github.com/phamngocvinh/automatic-engine.git
-   ```
-2. Run project with VS
-
-
-
-<!-- ROADMAP -->
-## Roadmap
-
-See the [open issues](https://github.com/phamngocvinh/automatic-engine/issues) for a list of proposed features (and known issues).
-
-
-
-<!-- CONTRIBUTING -->
-## Contributing
-
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-
-
-<!-- LICENSE -->
-## License
-
-Distributed under the GPL-3.0 License. See `LICENSE` for more information.
-
-
-
-<!-- CONTACT -->
-## Contact
-
-[![Mail][mail-shield]][mail-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-
-Project Link: [https://github.com/phamngocvinh/automatic-engine](https://github.com/phamngocvinh/automatic-engine)
-
-
-
-<!-- ACKNOWLEDGEMENTS -->
-## Acknowledgements
-
-* [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)
-* [Windows Presentation Foundation](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/)
-* [Shields.io](https://shields.io)
-
+Result:
+> dummy_no1document_.txt
+> 
+> dummy_no2document_.txt
+> 
+> dummy_no3document_.txt
