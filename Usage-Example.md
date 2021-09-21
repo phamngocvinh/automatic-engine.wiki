@@ -34,7 +34,7 @@
 
 <!-- Insert Into -->
 ### Insert Into
-0. Dummy data
+Test data:
 > dummy_no1.txt
 > 
 > dummy_no2.txt
