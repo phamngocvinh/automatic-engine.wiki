@@ -91,3 +91,10 @@ Allow you to place Ascending or Descending number into file name
 2. Insert begin number to Increase or Decrease
 
 ![Numbering Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_numbering1.jpg "Demo")
+
+Execution Result:
+> 1city_document.txt
+> 
+> 2company_document.txt
+> 
+> 3corporation_document.txt
