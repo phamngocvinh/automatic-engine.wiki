@@ -29,11 +29,17 @@
     <li>
       <a href="#insert-into">Insert Into</a>
     </li>
+    <li>
+      <a href="#numbering">Numbering</a>
+    </li>
   </ol>
 </details>
 
 <!-- Insert Into -->
 ### Insert Into
+
+Allow you to insert word to file name
+
 0. Test data:
 > dummy_no1.txt
 > 
@@ -66,3 +72,14 @@ Execution Result:
 > dummy_no2_document.txt
 > 
 > dummy_no3_document.txt
+
+
+<!-- Numbering -->
+### Numbering
+0. Test data:
+> city_document.txt
+> 
+> company_document.txt
+> 
+> corporation_document.txt
+
