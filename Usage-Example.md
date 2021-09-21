@@ -65,8 +65,8 @@ You can also use `Last` checkbox option to insert word to the end of file name
 ![Insert Demo](https://github.com/phamngocvinh/automatic-engine/blob/main/images/demo_insert3.jpg "Demo")
 
 Result:
-> dummy_no1document_.txt
+> dummy_no1_document.txt
 > 
-> dummy_no2document_.txt
+> dummy_no2_document.txt
 > 
-> dummy_no3document_.txt
+> dummy_no3_document.txt
