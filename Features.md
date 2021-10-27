@@ -6,7 +6,7 @@
     <img src="https://github.com/phamngocvinh/automatic-engine/blob/main/images/icon-192x192.png" alt="Logo" width="80" height="80">
   </a>
 
-  <h3 align="center">Usage Example</h3>
+  <h3 align="center">Features</h3>
 
   <p align="center">
     Advanced options demo
